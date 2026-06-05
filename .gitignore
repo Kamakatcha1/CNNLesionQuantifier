@@ -1,0 +1,17 @@
+# Images
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tiff
+*.gif
+*.webp
+
+# Trained models
+*.h5
+*.pt
+*.pth
+
+# Python cache
+__pycache__/
+*.pyc
